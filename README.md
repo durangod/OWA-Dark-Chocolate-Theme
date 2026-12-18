@@ -21,8 +21,8 @@
  SOFTWARE.                                                                     
 
 About:
-[b]This version is ONLY for OWA installed versions LESS THAN 2.0.0, it will not work on OWA Version 2.0.0 and above. 
-This is also not a complete css theme, it has just the basics done.  If you want a complete theme see our new version comming out soon. [/b]
+** This version is ONLY for OWA installed versions LESS THAN 2.0.0, it will not work on OWA Version 2.0.0 and above. 
+This is also not a complete css theme, it has just the basics done.  If you want a complete theme see our new version comming out soon. **
 
 OWA Open Web Analytics CUSTOM Dark Chocolate Theme (dark_chocolate) theme by David Livingston (aka durangodave)
 This is a custom theme derived from OWA css files. Remember! Just the changes are posted here not the whole css from the original file 
